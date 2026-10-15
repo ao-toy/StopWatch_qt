@@ -1,0 +1,6 @@
+|rm_chatt
+Q <= inst.DB_MAX_OUTPUT_PORT_TYPE
+sw_in_R => inst9.IN0
+sw_in_S => inst.IN1
+
+
