@@ -1,0 +1,11 @@
+Fitter Status : Successful - Thu Oct 15 14:20:52 2026
+Quartus II Version : 9.0 Build 235 06/17/2009 SP 2 SJ Web Edition
+Revision Name : edge
+Top-level Entity Name : edge
+Family : ACEX1K
+Device : EP1K10TC100-3
+Timing Models : Final
+Total logic elements : 2 / 576 ( < 1 % )
+Total pins : 3 / 66 ( 5 % )
+Total memory bits : 0 / 12,288 ( 0 % )
+Total PLLs : 0
