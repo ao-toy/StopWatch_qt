@@ -1,0 +1,8 @@
+|controler
+B <= inst.DB_MAX_OUTPUT_PORT_TYPE
+reset => inst.ACLR
+A => inst~1.IN0
+A => inst~0.IN1
+clock => inst.CLK
+
+
