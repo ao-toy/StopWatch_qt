@@ -1,0 +1,630 @@
+Fitter report for STOPWATCH
+Mon Nov 30 01:48:08 2026
+Quartus II Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Fitter Summary
+  3. Fitter Settings
+  4. Parallel Compilation
+  5. Fitter Device Options
+  6. Input Pins
+  7. Output Pins
+  8. All Package Pins
+  9. Control Signals
+ 10. Global & Other Fast Signals
+ 11. Non-Global High Fan-Out Signals
+ 12. Peripheral Signals
+ 13. LAB
+ 14. Local Routing Interconnect
+ 15. LAB External Interconnect
+ 16. Row Interconnect
+ 17. LAB Column Interconnect
+ 18. LAB Column Interconnect
+ 19. Fitter Resource Usage Summary
+ 20. Fitter Resource Utilization by Entity
+ 21. Delay Chain Summary
+ 22. Pin-Out File
+ 23. Fitter Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------+
+; Fitter Summary                                                       ;
++-----------------------+----------------------------------------------+
+; Fitter Status         ; Successful - Mon Nov 30 01:48:08 2026        ;
+; Quartus II Version    ; 9.0 Build 235 06/17/2009 SP 2 SJ Web Edition ;
+; Revision Name         ; STOPWATCH                                    ;
+; Top-level Entity Name ; STOPWATCH                                    ;
+; Family                ; ACEX1K                                       ;
+; Device                ; EP1K10TC100-3                                ;
+; Timing Models         ; Final                                        ;
+; Total logic elements  ; 67 / 576 ( 12 % )                            ;
+; Total pins            ; 38 / 66 ( 58 % )                             ;
+; Total memory bits     ; 0 / 12,288 ( 0 % )                           ;
+; Total PLLs            ; 0                                            ;
++-----------------------+----------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------+
+; Fitter Settings                                                                                      ;
++------------------------------------------------------------+--------------------+--------------------+
+; Option                                                     ; Setting            ; Default Value      ;
++------------------------------------------------------------+--------------------+--------------------+
+; Device                                                     ; EP1K10TC100-3      ;                    ;
+; Use smart compilation                                      ; Off                ; Off                ;
+; Use TimeQuest Timing Analyzer                              ; Off                ; Off                ;
+; Router Timing Optimization Level                           ; Normal             ; Normal             ;
+; Placement Effort Multiplier                                ; 1.0                ; 1.0                ;
+; Router Effort Multiplier                                   ; 1.0                ; 1.0                ;
+; Optimize Timing                                            ; Normal compilation ; Normal compilation ;
+; Optimize Timing for ECOs                                   ; Off                ; Off                ;
+; Regenerate full fit report during ECO compiles             ; Off                ; Off                ;
+; Optimize IOC Register Placement for Timing                 ; On                 ; On                 ;
+; Limit to One Fitting Attempt                               ; Off                ; Off                ;
+; Final Placement Optimizations                              ; Automatically      ; Automatically      ;
+; Fitter Aggressive Routability Optimizations                ; Automatically      ; Automatically      ;
+; Fitter Initial Placement Seed                              ; 1                  ; 1                  ;
+; Slow Slew Rate                                             ; Off                ; Off                ;
+; PCI I/O                                                    ; Off                ; Off                ;
+; Auto Global Memory Control Signals                         ; Off                ; Off                ;
+; Logic Cell Insertion - Individual Logic Cells              ; On                 ; On                 ;
+; Logic Cell Insertion - I/Os Fed By Carry or Cascade Chains ; On                 ; On                 ;
+; Fitter Effort                                              ; Auto Fit           ; Auto Fit           ;
+; Auto Global Clock                                          ; On                 ; On                 ;
+; Auto Global Output Enable                                  ; On                 ; On                 ;
+; Auto Global Register Control Signals                       ; On                 ; On                 ;
+; Force Fitter to Avoid Periphery Placement Warnings         ; Off                ; Off                ;
++------------------------------------------------------------+--------------------+--------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 10     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++-------------------------------------------------------------------------+
+; Fitter Device Options                                                   ;
++----------------------------------------------+--------------------------+
+; Option                                       ; Setting                  ;
++----------------------------------------------+--------------------------+
+; Enable user-supplied start-up clock (CLKUSR) ; Off                      ;
+; Enable device-wide reset (DEV_CLRn)          ; Off                      ;
+; Enable device-wide output enable (DEV_OE)    ; Off                      ;
+; Enable INIT_DONE output                      ; Off                      ;
+; Configuration scheme                         ; Passive Serial           ;
+; nWS, nRS, nCS, CS                            ; Unreserved               ;
+; RDYnBUSY                                     ; Unreserved               ;
+; Data[7..1]                                   ; Unreserved               ;
+; Reserve all unused pins                      ; As output driving ground ;
+; Base pin-out file on sameframe device        ; Off                      ;
++----------------------------------------------+--------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Input Pins                                                                                                                                                 ;
++----------+-------+-----+------+---------+--------+--------------+-------------------------+---------------+-----------------+---------------+--------------+
+; Name     ; Pin # ; Row ; Col. ; Fan-Out ; Global ; I/O Register ; Use Local Routing Input ; Power Up High ; PCI I/O Enabled ; Single-Pin CE ; I/O Standard ;
++----------+-------+-----+------+---------+--------+--------------+-------------------------+---------------+-----------------+---------------+--------------+
+; clock_in ; 39    ; --  ; --   ; 23      ; yes    ; no           ; no                      ; no            ; no              ; no            ; LVTTL/LVCMOS ;
+; reset_S/ ; 89    ; --  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no              ; no            ; LVTTL/LVCMOS ;
+; reset_R/ ; 38    ; --  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no              ; no            ; LVTTL/LVCMOS ;
+; ST_S/    ; 40    ; --  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no              ; no            ; LVTTL/LVCMOS ;
+; ST_R/    ; 90    ; --  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no              ; no            ; LVTTL/LVCMOS ;
++----------+-------+-----+------+---------+--------+--------------+-------------------------+---------------+-----------------+---------------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Output Pins                                                                                                                                                                                           ;
++---------+-------+-----+------+--------------+--------------------------+---------------+----------------+-----------------+---------------+---------------+------------+---------------+--------------+
+; Name    ; Pin # ; Row ; Col. ; I/O Register ; Use Local Routing Output ; Power Up High ; Slow Slew Rate ; PCI I/O Enabled ; Single-Pin OE ; Single-Pin CE ; Open Drain ; TRI Primitive ; I/O Standard ;
++---------+-------+-----+------+--------------+--------------------------+---------------+----------------+-----------------+---------------+---------------+------------+---------------+--------------+
+; 1/10s_a ; 62    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1/10s_b ; 86    ; --  ; 9    ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1/10s_c ; 5     ;  A  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1/10s_e ; 47    ; --  ; 9    ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1/10s_d ; 61    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1/10s_f ; 46    ; --  ; 10   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1/10s_g ; 22    ;  C  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1s_e    ; 56    ;  C  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1s_a    ; 57    ;  C  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1s_b    ; 58    ;  C  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1s_c    ; 20    ;  C  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1s_d    ; 21    ;  C  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1s_f    ; 23    ;  C  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1s_g    ; 45    ; --  ; 11   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 10s_a   ; 43    ; --  ; 12   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 10s_b   ; 65    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 10s_c   ; 9     ;  A  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 10s_e   ; 14    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 10s_d   ; 15    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 10s_f   ; 63    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 10s_g   ; 87    ; --  ; 12   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1m_a    ; 71    ;  A  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1m_b    ; 70    ;  A  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1m_c    ; 81    ; --  ; 3    ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1m_e    ; 69    ;  A  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1m_d    ; 64    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1m_f    ; 77    ; --  ; 1    ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; 1m_g    ; 16    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; reset   ; 34    ; --  ; 14   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; OOPS    ; 6     ;  A  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; SYNC    ; 10    ;  A  ; --   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; EDGE    ; 26    ; --  ; 23   ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
+; RUN     ; 49    ; --  ; 6    ; no           ; no                       ; no            ; no             ; no              ; no            ; no            ; no         ; no            ; LVTTL/LVCMOS ;
++---------+-------+-----+------+--------------+--------------------------+---------------+----------------+-----------------+---------------+---------------+------------+---------------+--------------+
+
+
++-----------------------------------+
+; All Package Pins                  ;
++-------+------------+--------------+
+; Pin # ; Usage      ; I/O Standard ;
++-------+------------+--------------+
+; 1     ; ^CONF_DONE ;              ;
+; 2     ; ^nCEO      ;              ;
+; 3     ; #TDO       ;              ;
+; 4     ; VCC_IO     ;              ;
+; 5     ; 1/10s_c    ; LVTTL/LVCMOS ;
+; 6     ; OOPS       ; LVTTL/LVCMOS ;
+; 7     ; GND*       ;              ;
+; 8     ; GND*       ;              ;
+; 9     ; 10s_c      ; LVTTL/LVCMOS ;
+; 10    ; SYNC       ; LVTTL/LVCMOS ;
+; 11    ; GND_INT    ;              ;
+; 12    ; VCC_INT    ;              ;
+; 13    ; GND*       ;              ;
+; 14    ; 10s_e      ; LVTTL/LVCMOS ;
+; 15    ; 10s_d      ; LVTTL/LVCMOS ;
+; 16    ; 1m_g       ; LVTTL/LVCMOS ;
+; 17    ; VCC_IO     ;              ;
+; 18    ; GND_INT    ;              ;
+; 19    ; GND*       ;              ;
+; 20    ; 1s_c       ; LVTTL/LVCMOS ;
+; 21    ; 1s_d       ; LVTTL/LVCMOS ;
+; 22    ; 1/10s_g    ; LVTTL/LVCMOS ;
+; 23    ; 1s_f       ; LVTTL/LVCMOS ;
+; 24    ; #TMS       ;              ;
+; 25    ; ^nSTATUS   ;              ;
+; 26    ; EDGE       ; LVTTL/LVCMOS ;
+; 27    ; GND*       ;              ;
+; 28    ; GND*       ;              ;
+; 29    ; GND*       ;              ;
+; 30    ; GND*       ;              ;
+; 31    ; GND*       ;              ;
+; 32    ; GND*       ;              ;
+; 33    ; GND*       ;              ;
+; 34    ; reset      ; LVTTL/LVCMOS ;
+; 35    ; VCC_INT    ;              ;
+; 36    ; GND_INT    ;              ;
+; 37    ; VCC_CKLK   ;              ;
+; 38    ; reset_R/   ; LVTTL/LVCMOS ;
+; 39    ; clock_in   ; LVTTL/LVCMOS ;
+; 40    ; ST_S/      ; LVTTL/LVCMOS ;
+; 41    ; GND_CKLK   ;              ;
+; 42    ; GND_INT    ;              ;
+; 43    ; 10s_a      ; LVTTL/LVCMOS ;
+; 44    ; VCC_IO     ;              ;
+; 45    ; 1s_g       ; LVTTL/LVCMOS ;
+; 46    ; 1/10s_f    ; LVTTL/LVCMOS ;
+; 47    ; 1/10s_e    ; LVTTL/LVCMOS ;
+; 48    ; GND*       ;              ;
+; 49    ; RUN        ; LVTTL/LVCMOS ;
+; 50    ; GND*       ;              ;
+; 51    ; ^nCONFIG   ;              ;
+; 52    ; VCC_INT    ;              ;
+; 53    ; ^MSEL1     ;              ;
+; 54    ; ^MSEL0     ;              ;
+; 55    ; GND*       ;              ;
+; 56    ; 1s_e       ; LVTTL/LVCMOS ;
+; 57    ; 1s_a       ; LVTTL/LVCMOS ;
+; 58    ; 1s_b       ; LVTTL/LVCMOS ;
+; 59    ; GND_INT    ;              ;
+; 60    ; VCC_INT    ;              ;
+; 61    ; 1/10s_d    ; LVTTL/LVCMOS ;
+; 62    ; 1/10s_a    ; LVTTL/LVCMOS ;
+; 63    ; 10s_f      ; LVTTL/LVCMOS ;
+; 64    ; 1m_d       ; LVTTL/LVCMOS ;
+; 65    ; 10s_b      ; LVTTL/LVCMOS ;
+; 66    ; GND_INT    ;              ;
+; 67    ; VCC_IO     ;              ;
+; 68    ; GND*       ;              ;
+; 69    ; 1m_e       ; LVTTL/LVCMOS ;
+; 70    ; 1m_b       ; LVTTL/LVCMOS ;
+; 71    ; 1m_a       ; LVTTL/LVCMOS ;
+; 72    ; VCC_INT    ;              ;
+; 73    ; #TDI       ;              ;
+; 74    ; ^nCE       ;              ;
+; 75    ; ^DCLK      ;              ;
+; 76    ; ^DATA0     ;              ;
+; 77    ; 1m_f       ; LVTTL/LVCMOS ;
+; 78    ; GND*       ;              ;
+; 79    ; GND*       ;              ;
+; 80    ; GND*       ;              ;
+; 81    ; 1m_c       ; LVTTL/LVCMOS ;
+; 82    ; GND*       ;              ;
+; 83    ; VCC_IO     ;              ;
+; 84    ; GND*       ;              ;
+; 85    ; GND*       ;              ;
+; 86    ; 1/10s_b    ; LVTTL/LVCMOS ;
+; 87    ; 10s_g      ; LVTTL/LVCMOS ;
+; 88    ; GND_INT    ;              ;
+; 89    ; reset_S/   ; LVTTL/LVCMOS ;
+; 90    ; ST_R/      ; LVTTL/LVCMOS ;
+; 91    ; GND+       ;              ;
+; 92    ; VCC_INT    ;              ;
+; 93    ; GND*       ;              ;
+; 94    ; GND*       ;              ;
+; 95    ; GND_INT    ;              ;
+; 96    ; GND*       ;              ;
+; 97    ; GND*       ;              ;
+; 98    ; GND*       ;              ;
+; 99    ; GND*       ;              ;
+; 100   ; #TCK       ;              ;
++-------+------------+--------------+
+
+
++----------------------------------------------------------------------------+
+; Control Signals                                                            ;
++--------------------------+---------+---------+--------------+--------------+
+; Name                     ; Pin #   ; Fan-Out ; Usage        ; Global Usage ;
++--------------------------+---------+---------+--------------+--------------+
+; rm_chatt:inst2|inst~1    ; LC1_C14 ; 22      ; Async. clear ; Internal     ;
+; controler:inst7|inst     ; LC2_B5  ; 6       ; Clock enable ; Non-global   ;
+; edge:inst6|inst1         ; LC6_A23 ; 2       ; Clock enable ; Non-global   ;
+; clock_in                 ; 39      ; 23      ; Clock        ; Pin          ;
+; 10counter:inst11|inst3~0 ; LC6_B1  ; 2       ; Clock enable ; Non-global   ;
+; 6counter:inst12|inst12   ; LC2_B2  ; 3       ; Clock enable ; Non-global   ;
+; 10counter:inst9|inst3~0  ; LC4_B3  ; 2       ; Clock enable ; Non-global   ;
+; 10counter:inst10|inst5   ; LC1_B3  ; 5       ; Clock enable ; Non-global   ;
+; 10counter:inst9|inst5    ; LC2_B3  ; 5       ; Clock enable ; Non-global   ;
+; 10counter:inst10|inst3~0 ; LC3_C2  ; 2       ; Clock enable ; Non-global   ;
+; 16counter:inst8|inst8    ; LC1_B5  ; 5       ; Clock enable ; Non-global   ;
+; 16counter:inst8|inst10   ; LC8_B3  ; 1       ; Clock enable ; Non-global   ;
+; 16counter:inst8|inst~0   ; LC6_B5  ; 1       ; Clock enable ; Non-global   ;
+; 16counter:inst8|inst9~0  ; LC7_B5  ; 1       ; Clock enable ; Non-global   ;
++--------------------------+---------+---------+--------------+--------------+
+
+
++----------------------------------------------------+
+; Global & Other Fast Signals                        ;
++-----------------------+---------+---------+--------+
+; Name                  ; Pin #   ; Fan-Out ; Global ;
++-----------------------+---------+---------+--------+
+; rm_chatt:inst2|inst~1 ; LC1_C14 ; 22      ; yes    ;
+; clock_in              ; 39      ; 23      ; yes    ;
+; reset_S/              ; 89      ; 1       ; no     ;
+; reset_R/              ; 38      ; 1       ; no     ;
+; ST_S/                 ; 40      ; 1       ; no     ;
+; ST_R/                 ; 90      ; 1       ; no     ;
++-----------------------+---------+---------+--------+
+
+
++-------------------------------------+
+; Non-Global High Fan-Out Signals     ;
++---------------------------+---------+
+; Name                      ; Fan-Out ;
++---------------------------+---------+
+; 6counter:inst12|inst5~4   ; 12      ;
+; 10counter:inst10|inst14~4 ; 12      ;
+; 6counter:inst12|inst3~4   ; 11      ;
+; 10counter:inst11|inst14~4 ; 11      ;
+; 10counter:inst9|inst14~4  ; 11      ;
+; 10counter:inst9|inst12~4  ; 9       ;
+; 10counter:inst10|inst13~4 ; 9       ;
+; 10counter:inst11|inst13~4 ; 9       ;
+; 6counter:inst12|inst4~4   ; 9       ;
+; 10counter:inst11|inst12~4 ; 9       ;
+; 10counter:inst10|inst12~4 ; 9       ;
+; 10counter:inst9|inst13~4  ; 9       ;
+; 10counter:inst10|inst11~4 ; 7       ;
+; 10counter:inst9|inst11~4  ; 7       ;
+; controler:inst7|inst~4    ; 6       ;
+; 10counter:inst11|inst11~5 ; 6       ;
+; 10counter:inst10|inst5~0  ; 5       ;
+; 16counter:inst8|inst11~4  ; 5       ;
+; 10counter:inst9|inst5~0   ; 5       ;
+; 16counter:inst8|inst8~0   ; 5       ;
+; 16counter:inst8|inst14~4  ; 4       ;
+; 6counter:inst12|inst12~0  ; 3       ;
+; rm_chatt:inst|inst~2      ; 3       ;
+; synchro_cir:inst5|inst1~1 ; 3       ;
+; 16counter:inst8|inst13~4  ; 3       ;
+; 10counter:inst9|inst3~2   ; 2       ;
+; 10counter:inst9|inst3~3   ; 2       ;
+; 10counter:inst11|inst3~1  ; 2       ;
+; edge:inst6|inst1~0        ; 2       ;
+; 16counter:inst8|inst12~4  ; 2       ;
+; 10counter:inst10|inst3~2  ; 2       ;
+; reset_R/                  ; 1       ;
+; 7seg_dec:inst16|inst17~1  ; 1       ;
+; 7seg_dec:inst14|inst22~0  ; 1       ;
+; 7seg_dec:inst14|inst23~0  ; 1       ;
+; 7seg_dec:inst15|inst26~1  ; 1       ;
+; 7seg_dec:inst15|inst23~0  ; 1       ;
+; 7seg_dec:inst15|inst27~1  ; 1       ;
+; 16counter:inst8|inst10~0  ; 1       ;
+; 7seg_dec:inst15|inst22~0  ; 1       ;
+; synchro_cir:inst5|inst~1  ; 1       ;
+; 7seg_dec:inst15|inst17~1  ; 1       ;
+; reset_S/                  ; 1       ;
+; 7seg_dec:inst13|inst24~0  ; 1       ;
+; ST_S/                     ; 1       ;
+; edge:inst6|inst~1         ; 1       ;
+; 7seg_dec:inst16|inst23~0  ; 1       ;
+; 7seg_dec:inst16|inst24~0  ; 1       ;
+; 7seg_dec:inst16|inst27~1  ; 1       ;
+; 7seg_dec:inst14|inst27~1  ; 1       ;
++---------------------------+---------+
+
+
++---------------------------------------------------------------------------------------------------------+
+; Peripheral Signals                                                                                      ;
++-----------------------+---------+--------------+-----------------+---------------------------+----------+
+; Peripheral Signal     ; Source  ; Usage        ; Dedicated Clock ; Peripheral Control Signal ; Polarity ;
++-----------------------+---------+--------------+-----------------+---------------------------+----------+
+; rm_chatt:inst2|inst~1 ; LC1_C14 ; Async. clear ; no              ; yes                       ; -ve      ;
++-----------------------+---------+--------------+-----------------+---------------------------+----------+
+
+
++-------------------------------------------+
+; LAB                                       ;
++--------------------------+----------------+
+; Number of Logic Elements ; Number of LABs ;
++--------------------------+----------------+
+; 0                        ; 54             ;
+; 1                        ; 7              ;
+; 2                        ; 1              ;
+; 3                        ; 1              ;
+; 4                        ; 1              ;
+; 5                        ; 3              ;
+; 6                        ; 1              ;
+; 7                        ; 2              ;
+; 8                        ; 2              ;
++--------------------------+----------------+
+
+
++----------------------------------------------+
+; Local Routing Interconnect                   ;
++-----------------------------+----------------+
+; Local Routing Interconnects ; Number of LABs ;
++-----------------------------+----------------+
+; 0                           ; 62             ;
+; 1                           ; 4              ;
+; 2                           ; 0              ;
+; 3                           ; 0              ;
+; 4                           ; 2              ;
+; 5                           ; 2              ;
+; 6                           ; 1              ;
+; 7                           ; 1              ;
++-----------------------------+----------------+
+
+
++---------------------------------------------+
+; LAB External Interconnect                   ;
++----------------------------+----------------+
+; LAB External Interconnects ; Number of LABs ;
++----------------------------+----------------+
+; 0                          ; 54             ;
+; 1                          ; 1              ;
+; 2                          ; 3              ;
+; 3                          ; 7              ;
+; 4                          ; 5              ;
+; 5                          ; 1              ;
+; 6                          ; 1              ;
++----------------------------+----------------+
+
+
++----------------------------------------------------------------------------------------+
+; Row Interconnect                                                                       ;
++-------+-------------------+-----------------------------+------------------------------+
+; Row   ; Interconnect Used ; Left Half Interconnect Used ; Right Half Interconnect Used ;
++-------+-------------------+-----------------------------+------------------------------+
+;  A    ;  3 / 96 ( 3 % )   ;  3 / 48 ( 6 % )             ;  2 / 48 ( 4 % )              ;
+;  B    ;  15 / 96 ( 16 % ) ;  12 / 48 ( 25 % )           ;  0 / 48 ( 0 % )              ;
+;  C    ;  5 / 96 ( 5 % )   ;  7 / 48 ( 15 % )            ;  0 / 48 ( 0 % )              ;
+; Total ;  23 / 288 ( 8 % ) ;  22 / 144 ( 15 % )          ;  2 / 144 ( 1 % )             ;
++-------+-------------------+-----------------------------+------------------------------+
+
+
++---------------------------+
+; LAB Column Interconnect   ;
++-------+-------------------+
+; Col.  ; Interconnect Used ;
++-------+-------------------+
+; 1     ;  1 / 24 ( 4 % )   ;
+; 2     ;  3 / 24 ( 13 % )  ;
+; 3     ;  3 / 24 ( 13 % )  ;
+; 4     ;  1 / 24 ( 4 % )   ;
+; 5     ;  0 / 24 ( 0 % )   ;
+; 6     ;  1 / 24 ( 4 % )   ;
+; 7     ;  0 / 24 ( 0 % )   ;
+; 8     ;  1 / 24 ( 4 % )   ;
+; 9     ;  3 / 24 ( 13 % )  ;
+; 10    ;  2 / 24 ( 8 % )   ;
+; 11    ;  1 / 24 ( 4 % )   ;
+; 12    ;  2 / 24 ( 8 % )   ;
+; 13    ;  0 / 24 ( 0 % )   ;
+; 14    ;  2 / 24 ( 8 % )   ;
+; 15    ;  0 / 24 ( 0 % )   ;
+; 16    ;  0 / 24 ( 0 % )   ;
+; 17    ;  0 / 24 ( 0 % )   ;
+; 18    ;  0 / 24 ( 0 % )   ;
+; 19    ;  0 / 24 ( 0 % )   ;
+; 20    ;  0 / 24 ( 0 % )   ;
+; 21    ;  0 / 24 ( 0 % )   ;
+; 22    ;  0 / 24 ( 0 % )   ;
+; 23    ;  1 / 24 ( 4 % )   ;
+; 24    ;  0 / 24 ( 0 % )   ;
+; Total ;  21 / 576 ( 4 % ) ;
++-------+-------------------+
+
+
++---------------------------+
+; LAB Column Interconnect   ;
++-------+-------------------+
+; Col.  ; Interconnect Used ;
++-------+-------------------+
+; 1     ;  0 / 48 ( 0 % )   ;
+; Total ;  0 / 48 ( 0 % )   ;
++-------+-------------------+
+
+
++-------------------------------------------------------------+
+; Fitter Resource Usage Summary                               ;
++-----------------------------------+-------------------------+
+; Resource                          ; Usage                   ;
++-----------------------------------+-------------------------+
+; Total logic elements              ; 67 / 576 ( 12 % )       ;
+; Registers                         ; 23 / 576 ( 4 % )        ;
+; Logic elements in carry chains    ; 0                       ;
+; User inserted logic elements      ; 0                       ;
+; I/O pins                          ; 38 / 66 ( 58 % )        ;
+;     -- Clock pins                 ; 2 / 2 ( 100 % )         ;
+;     -- Dedicated input pins       ; 6 / 4 ( 150 % )         ;
+; Global signals                    ; 2                       ;
+; EABs                              ; 0 / 3 ( 0 % )           ;
+; Total memory bits                 ; 0 / 12,288 ( 0 % )      ;
+; Total RAM block bits              ; 0 / 12,288 ( 0 % )      ;
+; Maximum fan-out node              ; clock_in                ;
+; Maximum fan-out                   ; 23                      ;
+; Highest non-global fan-out signal ; 10counter:inst10|inst14 ;
+; Highest non-global fan-out        ; 12                      ;
+; Total fan-out                     ; 278                     ;
+; Average fan-out                   ; 2.65                    ;
++-----------------------------------+-------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fitter Resource Utilization by Entity                                                                                                                                                                           ;
++----------------------------+-------------+--------------+-------------+------+--------------+-------------------+------------------+-----------------+------------+------------------------------+--------------+
+; Compilation Hierarchy Node ; Logic Cells ; LC Registers ; Memory Bits ; Pins ; LUT-Only LCs ; Register-Only LCs ; LUT/Register LCs ; Carry Chain LCs ; Packed LCs ; Full Hierarchy Name          ; Library Name ;
++----------------------------+-------------+--------------+-------------+------+--------------+-------------------+------------------+-----------------+------------+------------------------------+--------------+
+; |STOPWATCH                 ; 67 (0)      ; 23           ; 0           ; 38   ; 44 (0)       ; 3 (0)             ; 20 (0)           ; 0 (0)           ; 0 (0)      ; |STOPWATCH                   ; work         ;
+;    |10counter:inst10|      ; 7 (7)       ; 4            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 4 (4)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|10counter:inst10  ; work         ;
+;    |10counter:inst11|      ; 6 (6)       ; 4            ; 0           ; 0    ; 2 (2)        ; 0 (0)             ; 4 (4)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|10counter:inst11  ; work         ;
+;    |10counter:inst9|       ; 7 (7)       ; 4            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 4 (4)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|10counter:inst9   ; work         ;
+;    |16counter:inst8|       ; 8 (8)       ; 4            ; 0           ; 0    ; 4 (4)        ; 0 (0)             ; 4 (4)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|16counter:inst8   ; work         ;
+;    |6counter:inst12|       ; 4 (4)       ; 3            ; 0           ; 0    ; 1 (1)        ; 0 (0)             ; 3 (3)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|6counter:inst12   ; work         ;
+;    |7seg_dec:inst13|       ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|7seg_dec:inst13   ; work         ;
+;    |7seg_dec:inst14|       ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|7seg_dec:inst14   ; work         ;
+;    |7seg_dec:inst15|       ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|7seg_dec:inst15   ; work         ;
+;    |7seg_dec:inst16|       ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|7seg_dec:inst16   ; work         ;
+;    |controler:inst7|       ; 1 (1)       ; 1            ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 1 (1)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|controler:inst7   ; work         ;
+;    |edge:inst6|            ; 2 (2)       ; 1            ; 0           ; 0    ; 1 (1)        ; 1 (1)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|edge:inst6        ; work         ;
+;    |rm_chatt:inst2|        ; 1 (1)       ; 0            ; 0           ; 0    ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|rm_chatt:inst2    ; work         ;
+;    |rm_chatt:inst|         ; 1 (1)       ; 0            ; 0           ; 0    ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|rm_chatt:inst     ; work         ;
+;    |synchro_cir:inst5|     ; 2 (2)       ; 2            ; 0           ; 0    ; 0 (0)        ; 2 (2)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |STOPWATCH|synchro_cir:inst5 ; work         ;
++----------------------------+-------------+--------------+-------------+------+--------------+-------------------+------------------+-----------------+------------+------------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++-----------------------------------+
+; Delay Chain Summary               ;
++----------+----------+-------------+
+; Name     ; Pin Type ; Pad to Core ;
++----------+----------+-------------+
+; clock_in ; Input    ; OFF         ;
+; reset_S/ ; Input    ; OFF         ;
+; reset_R/ ; Input    ; OFF         ;
+; ST_S/    ; Input    ; OFF         ;
+; ST_R/    ; Input    ; ON          ;
+; 1/10s_a  ; Output   ; OFF         ;
+; 1/10s_b  ; Output   ; OFF         ;
+; 1/10s_c  ; Output   ; OFF         ;
+; 1/10s_e  ; Output   ; OFF         ;
+; 1/10s_d  ; Output   ; OFF         ;
+; 1/10s_f  ; Output   ; OFF         ;
+; 1/10s_g  ; Output   ; OFF         ;
+; 1s_e     ; Output   ; OFF         ;
+; 1s_a     ; Output   ; OFF         ;
+; 1s_b     ; Output   ; OFF         ;
+; 1s_c     ; Output   ; OFF         ;
+; 1s_d     ; Output   ; OFF         ;
+; 1s_f     ; Output   ; OFF         ;
+; 1s_g     ; Output   ; OFF         ;
+; 10s_a    ; Output   ; OFF         ;
+; 10s_b    ; Output   ; OFF         ;
+; 10s_c    ; Output   ; OFF         ;
+; 10s_e    ; Output   ; OFF         ;
+; 10s_d    ; Output   ; OFF         ;
+; 10s_f    ; Output   ; OFF         ;
+; 10s_g    ; Output   ; OFF         ;
+; 1m_a     ; Output   ; OFF         ;
+; 1m_b     ; Output   ; OFF         ;
+; 1m_c     ; Output   ; OFF         ;
+; 1m_e     ; Output   ; OFF         ;
+; 1m_d     ; Output   ; OFF         ;
+; 1m_f     ; Output   ; OFF         ;
+; 1m_g     ; Output   ; OFF         ;
+; reset    ; Output   ; OFF         ;
+; OOPS     ; Output   ; OFF         ;
+; SYNC     ; Output   ; OFF         ;
+; EDGE     ; Output   ; OFF         ;
+; RUN      ; Output   ; OFF         ;
++----------+----------+-------------+
+
+
++--------------+
+; Pin-Out File ;
++--------------+
+The pin-out file can be found in C:/altera/DataBase/StopWatch_qt/STOPWATCH/STOPWATCH.pin.
+
+
++-----------------+
+; Fitter Messages ;
++-----------------+
+Info: *******************************************************************
+Info: Running Quartus II Fitter
+    Info: Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+    Info: Processing started: Mon Nov 30 01:48:07 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off STOPWATCH -c STOPWATCH
+Info: Selected device EP1K10TC100-3 for design "STOPWATCH"
+Info: Fitter is using the Classic Timing Analyzer
+Info: Timing requirements not specified -- optimizing circuit to achieve the following default global requirements
+    Info: Assuming a global fmax requirement of 1000 MHz
+    Info: Not setting a global tsu requirement
+    Info: Not setting a global tco requirement
+    Info: Not setting a global tpd requirement
+Info: Inserted 0 logic cells in first fitting attempt
+Info: Started fitting attempt 1 on Mon Nov 30 2026 at 01:48:08
+Info: Fitter placement preparation operations beginning
+Info: Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info: Fitter placement operations beginning
+Info: Fitter placement operations ending: elapsed time is 00:00:00
+Info: Fitter routing operations beginning
+Info: Fitter routing operations ending: elapsed time is 00:00:00
+Info: Quartus II Fitter was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 232 megabytes
+    Info: Processing ended: Mon Nov 30 01:48:08 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+

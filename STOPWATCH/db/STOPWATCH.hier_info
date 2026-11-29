@@ -1,0 +1,321 @@
+|STOPWATCH
+1/10s_a <= 7seg_dec:inst13.a_out
+ST_S/ => rm_chatt:inst.sw_in_S
+ST_R/ => rm_chatt:inst.sw_in_R
+clock_in => synchro_cir:inst5.clock
+clock_in => edge:inst6.clock
+clock_in => controler:inst7.clock
+clock_in => 16counter:inst8.clock_in
+clock_in => 10counter:inst9.clock_in
+clock_in => 10counter:inst10.clock_in
+clock_in => 6counter:inst12.clock_in
+clock_in => 10counter:inst11.clock_in
+reset_S/ => rm_chatt:inst2.sw_in_S
+reset_R/ => rm_chatt:inst2.sw_in_R
+1/10s_b <= 7seg_dec:inst13.b_out
+1/10s_c <= 7seg_dec:inst13.c_out
+1/10s_e <= 7seg_dec:inst13.e_out
+1/10s_d <= 7seg_dec:inst13.d_out
+1/10s_f <= 7seg_dec:inst13.f_out
+1/10s_g <= 7seg_dec:inst13.g_out
+1s_e <= 7seg_dec:inst14.e_out
+1s_a <= 7seg_dec:inst14.a_out
+1s_b <= 7seg_dec:inst14.b_out
+1s_c <= 7seg_dec:inst14.c_out
+1s_d <= 7seg_dec:inst14.d_out
+1s_f <= 7seg_dec:inst14.f_out
+1s_g <= 7seg_dec:inst14.g_out
+10s_a <= 7seg_dec:inst15.a_out
+10s_b <= 7seg_dec:inst15.b_out
+10s_c <= 7seg_dec:inst15.c_out
+10s_e <= 7seg_dec:inst15.e_out
+10s_d <= 7seg_dec:inst15.d_out
+10s_f <= 7seg_dec:inst15.f_out
+10s_g <= 7seg_dec:inst15.g_out
+1m_a <= 7seg_dec:inst16.a_out
+1m_b <= 7seg_dec:inst16.b_out
+1m_c <= 7seg_dec:inst16.c_out
+1m_e <= 7seg_dec:inst16.e_out
+1m_d <= 7seg_dec:inst16.d_out
+1m_f <= 7seg_dec:inst16.f_out
+1m_g <= 7seg_dec:inst16.g_out
+reset <= rm_chatt:inst2.Q
+OOPS <= inst46.DB_MAX_OUTPUT_PORT_TYPE
+SYNC <= synchro_cir:inst5.B
+EDGE <= edge:inst6.B
+RUN <= controler:inst7.B
+
+
+|STOPWATCH|7seg_dec:inst13
+e_out <= inst22.DB_MAX_OUTPUT_PORT_TYPE
+D0_in => inst22.IN0
+D0_in => inst8.IN0
+D0_in => inst11.IN0
+D0_in => inst12.IN0
+D0_in => inst20.IN0
+D0_in => inst6.IN0
+D0_in => inst15.IN0
+D0_in => inst21.IN0
+D0_in => inst19.IN0
+D1_in => inst5.IN0
+D1_in => inst8.IN1
+D1_in => inst9.IN0
+D1_in => inst12.IN1
+D1_in => inst16.IN1
+D1_in => inst17.IN1
+D1_in => inst19.IN1
+D2_in => inst7.IN1
+D2_in => inst4.IN0
+D2_in => inst12.IN2
+D2_in => inst14.IN2
+D2_in => inst16.IN2
+D2_in => inst15.IN2
+D2_in => inst19.IN2
+D2_in => inst18.IN2
+f_out <= inst26.DB_MAX_OUTPUT_PORT_TYPE
+D3_in => inst.IN0
+g_out <= inst23.DB_MAX_OUTPUT_PORT_TYPE
+a_out <= inst24.DB_MAX_OUTPUT_PORT_TYPE
+b_out <= inst25.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= inst17.DB_MAX_OUTPUT_PORT_TYPE
+d_out <= inst27.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|10counter:inst9
+q3_out <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+reset_in => inst9.IN0
+ci_in => inst7.IN0
+ci_in => inst14~1.IN0
+ci_in => inst14~0.IN1
+ci_in => inst.IN0
+ci_in => inst3.IN0
+ci_in => inst8.IN0
+ci_in => inst4.IN0
+ci_in => inst5.IN0
+clock_in => inst14.CLK
+clock_in => inst13.CLK
+clock_in => inst12.CLK
+clock_in => inst11.CLK
+q2_out <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+q1_out <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+q0_out <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+co_out <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|16counter:inst8
+co_out <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+reset_in => inst16.IN0
+ci_in => inst14~1.IN0
+ci_in => inst14~0.IN1
+ci_in => inst9.IN1
+ci_in => inst.IN2
+ci_in => inst8.IN3
+clock_in => inst14.CLK
+clock_in => inst13.CLK
+clock_in => inst12.CLK
+clock_in => inst11.CLK
+q3_out <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+q2_out <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+q1_out <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+q0_out <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|controler:inst7
+B <= inst.DB_MAX_OUTPUT_PORT_TYPE
+reset => inst.ACLR
+A => inst~1.IN0
+A => inst~0.IN1
+clock => inst.CLK
+
+
+|STOPWATCH|edge:inst6
+B <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.DATAIN
+clock => inst.CLK
+
+
+|STOPWATCH|synchro_cir:inst5
+B <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+clock => inst1.CLK
+clock => inst.CLK
+A => inst.DATAIN
+
+
+|STOPWATCH|rm_chatt:inst
+Q <= inst.DB_MAX_OUTPUT_PORT_TYPE
+sw_in_R => inst9.IN0
+sw_in_S => inst.IN1
+
+
+|STOPWATCH|rm_chatt:inst2
+Q <= inst.DB_MAX_OUTPUT_PORT_TYPE
+sw_in_R => inst9.IN0
+sw_in_S => inst.IN1
+
+
+|STOPWATCH|7seg_dec:inst14
+e_out <= inst22.DB_MAX_OUTPUT_PORT_TYPE
+D0_in => inst22.IN0
+D0_in => inst8.IN0
+D0_in => inst11.IN0
+D0_in => inst12.IN0
+D0_in => inst20.IN0
+D0_in => inst6.IN0
+D0_in => inst15.IN0
+D0_in => inst21.IN0
+D0_in => inst19.IN0
+D1_in => inst5.IN0
+D1_in => inst8.IN1
+D1_in => inst9.IN0
+D1_in => inst12.IN1
+D1_in => inst16.IN1
+D1_in => inst17.IN1
+D1_in => inst19.IN1
+D2_in => inst7.IN1
+D2_in => inst4.IN0
+D2_in => inst12.IN2
+D2_in => inst14.IN2
+D2_in => inst16.IN2
+D2_in => inst15.IN2
+D2_in => inst19.IN2
+D2_in => inst18.IN2
+f_out <= inst26.DB_MAX_OUTPUT_PORT_TYPE
+D3_in => inst.IN0
+g_out <= inst23.DB_MAX_OUTPUT_PORT_TYPE
+a_out <= inst24.DB_MAX_OUTPUT_PORT_TYPE
+b_out <= inst25.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= inst17.DB_MAX_OUTPUT_PORT_TYPE
+d_out <= inst27.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|10counter:inst10
+q3_out <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+reset_in => inst9.IN0
+ci_in => inst7.IN0
+ci_in => inst14~1.IN0
+ci_in => inst14~0.IN1
+ci_in => inst.IN0
+ci_in => inst3.IN0
+ci_in => inst8.IN0
+ci_in => inst4.IN0
+ci_in => inst5.IN0
+clock_in => inst14.CLK
+clock_in => inst13.CLK
+clock_in => inst12.CLK
+clock_in => inst11.CLK
+q2_out <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+q1_out <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+q0_out <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+co_out <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|7seg_dec:inst15
+e_out <= inst22.DB_MAX_OUTPUT_PORT_TYPE
+D0_in => inst22.IN0
+D0_in => inst8.IN0
+D0_in => inst11.IN0
+D0_in => inst12.IN0
+D0_in => inst20.IN0
+D0_in => inst6.IN0
+D0_in => inst15.IN0
+D0_in => inst21.IN0
+D0_in => inst19.IN0
+D1_in => inst5.IN0
+D1_in => inst8.IN1
+D1_in => inst9.IN0
+D1_in => inst12.IN1
+D1_in => inst16.IN1
+D1_in => inst17.IN1
+D1_in => inst19.IN1
+D2_in => inst7.IN1
+D2_in => inst4.IN0
+D2_in => inst12.IN2
+D2_in => inst14.IN2
+D2_in => inst16.IN2
+D2_in => inst15.IN2
+D2_in => inst19.IN2
+D2_in => inst18.IN2
+f_out <= inst26.DB_MAX_OUTPUT_PORT_TYPE
+D3_in => inst.IN0
+g_out <= inst23.DB_MAX_OUTPUT_PORT_TYPE
+a_out <= inst24.DB_MAX_OUTPUT_PORT_TYPE
+b_out <= inst25.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= inst17.DB_MAX_OUTPUT_PORT_TYPE
+d_out <= inst27.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|6counter:inst12
+q2 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+reset_in => inst.IN0
+ST_in => inst10.IN0
+ST_in => inst5~1.IN0
+ST_in => inst5~0.IN1
+ST_in => inst7.IN0
+ST_in => inst9.IN0
+ST_in => inst8.IN0
+ST_in => inst12.IN1
+q0 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clock_in => inst5.CLK
+clock_in => inst4.CLK
+clock_in => inst3.CLK
+q1 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+cout <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|7seg_dec:inst16
+e_out <= inst22.DB_MAX_OUTPUT_PORT_TYPE
+D0_in => inst22.IN0
+D0_in => inst8.IN0
+D0_in => inst11.IN0
+D0_in => inst12.IN0
+D0_in => inst20.IN0
+D0_in => inst6.IN0
+D0_in => inst15.IN0
+D0_in => inst21.IN0
+D0_in => inst19.IN0
+D1_in => inst5.IN0
+D1_in => inst8.IN1
+D1_in => inst9.IN0
+D1_in => inst12.IN1
+D1_in => inst16.IN1
+D1_in => inst17.IN1
+D1_in => inst19.IN1
+D2_in => inst7.IN1
+D2_in => inst4.IN0
+D2_in => inst12.IN2
+D2_in => inst14.IN2
+D2_in => inst16.IN2
+D2_in => inst15.IN2
+D2_in => inst19.IN2
+D2_in => inst18.IN2
+f_out <= inst26.DB_MAX_OUTPUT_PORT_TYPE
+D3_in => inst.IN0
+g_out <= inst23.DB_MAX_OUTPUT_PORT_TYPE
+a_out <= inst24.DB_MAX_OUTPUT_PORT_TYPE
+b_out <= inst25.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= inst17.DB_MAX_OUTPUT_PORT_TYPE
+d_out <= inst27.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|STOPWATCH|10counter:inst11
+q3_out <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+reset_in => inst9.IN0
+ci_in => inst7.IN0
+ci_in => inst14~1.IN0
+ci_in => inst14~0.IN1
+ci_in => inst.IN0
+ci_in => inst3.IN0
+ci_in => inst8.IN0
+ci_in => inst4.IN0
+ci_in => inst5.IN0
+clock_in => inst14.CLK
+clock_in => inst13.CLK
+clock_in => inst12.CLK
+clock_in => inst11.CLK
+q2_out <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+q1_out <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+q0_out <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+co_out <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+
+

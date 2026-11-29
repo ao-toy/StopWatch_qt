@@ -1,0 +1,208 @@
+Version 9.0 Build 235 06/17/2009 Service Pack 2 SJ Web Edition
+2
+10
+OFF
+OFF
+OFF
+ON
+ON
+OFF
+FV_OFF
+Level2
+0
+0
+VRSM_ON
+VHSM_ON
+0
+-- Start Library Paths --
+-- End Library Paths --
+-- Start VHDL Libraries --
+-- End VHDL Libraries --
+# entity
+7seg_dec
+# storage
+db|STOPWATCH.(1).cnf
+db|STOPWATCH.(1).cnf
+# case_insensitive
+# source_file
+7seg_dec.bdf
+1716b6cf392e27c4485d7a3394061ce
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+7seg_dec:inst13
+7seg_dec:inst14
+7seg_dec:inst15
+7seg_dec:inst16
+}
+# macro_sequence
+
+# end
+# entity
+10counter
+# storage
+db|STOPWATCH.(2).cnf
+db|STOPWATCH.(2).cnf
+# case_insensitive
+# source_file
+10counter.bdf
+c7768d3720a4216aef31876c91c9e3f6
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+10counter:inst9
+10counter:inst10
+10counter:inst11
+}
+# macro_sequence
+
+# end
+# entity
+16counter
+# storage
+db|STOPWATCH.(3).cnf
+db|STOPWATCH.(3).cnf
+# case_insensitive
+# source_file
+16counter.bdf
+85e6333c7f7b8fe491fb9f21e1e7578
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+16counter:inst8
+}
+# macro_sequence
+
+# end
+# entity
+controler
+# storage
+db|STOPWATCH.(4).cnf
+db|STOPWATCH.(4).cnf
+# case_insensitive
+# source_file
+controler.bdf
+eae598567639bc9bfba402119afbb
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+controler:inst7
+}
+# macro_sequence
+
+# end
+# entity
+edge
+# storage
+db|STOPWATCH.(5).cnf
+db|STOPWATCH.(5).cnf
+# case_insensitive
+# source_file
+edge.bdf
+655437aa556175c4b9286cffab5a71
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+edge:inst6
+}
+# macro_sequence
+
+# end
+# entity
+synchro_cir
+# storage
+db|STOPWATCH.(6).cnf
+db|STOPWATCH.(6).cnf
+# case_insensitive
+# source_file
+synchro_cir.bdf
+5124c5a5d16df932ed4d2804b62a444
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+synchro_cir:inst5
+}
+# macro_sequence
+
+# end
+# entity
+rm_chatt
+# storage
+db|STOPWATCH.(7).cnf
+db|STOPWATCH.(7).cnf
+# case_insensitive
+# source_file
+rm_chatt.bdf
+515bda8eb03849a821e86329117467f2
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+rm_chatt:inst
+rm_chatt:inst2
+}
+# macro_sequence
+
+# end
+# entity
+6counter
+# storage
+db|STOPWATCH.(8).cnf
+db|STOPWATCH.(8).cnf
+# case_insensitive
+# source_file
+6counter.bdf
+f71224cbe5cdf68313794cb3c39e969b
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+6counter:inst12
+}
+# macro_sequence
+
+# end
+# entity
+STOPWATCH
+# storage
+db|STOPWATCH.(0).cnf
+db|STOPWATCH.(0).cnf
+# case_insensitive
+# source_file
+STOPWATCH.bdf
+98bf5c9b6bf8a742ec2f5614a0a69ac
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+|
+}
+# macro_sequence
+
+# end
+# complete
+

@@ -1,0 +1,36 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 14.500 ns
+From           : 10counter:inst9|inst14
+To             : 1/10s_g
+From Clock     : clock_in
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clock_in'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 75.19 MHz ( period = 13.300 ns )
+From           : 16counter:inst8|inst12
+To             : 10counter:inst11|inst11
+From Clock     : clock_in
+To Clock       : clock_in
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

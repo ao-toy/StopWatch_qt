@@ -1,0 +1,35 @@
+|7seg_dec
+e_out <= inst22.DB_MAX_OUTPUT_PORT_TYPE
+D0_in => inst22.IN0
+D0_in => inst8.IN0
+D0_in => inst11.IN0
+D0_in => inst12.IN0
+D0_in => inst20.IN0
+D0_in => inst6.IN0
+D0_in => inst15.IN0
+D0_in => inst21.IN0
+D0_in => inst19.IN0
+D1_in => inst5.IN0
+D1_in => inst8.IN1
+D1_in => inst9.IN0
+D1_in => inst12.IN1
+D1_in => inst16.IN1
+D1_in => inst17.IN1
+D1_in => inst19.IN1
+D2_in => inst7.IN1
+D2_in => inst4.IN0
+D2_in => inst12.IN2
+D2_in => inst14.IN2
+D2_in => inst16.IN2
+D2_in => inst15.IN2
+D2_in => inst19.IN2
+D2_in => inst18.IN2
+f_out <= inst26.DB_MAX_OUTPUT_PORT_TYPE
+D3_in => inst.IN0
+g_out <= inst23.DB_MAX_OUTPUT_PORT_TYPE
+a_out <= inst24.DB_MAX_OUTPUT_PORT_TYPE
+b_out <= inst25.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= inst17.DB_MAX_OUTPUT_PORT_TYPE
+d_out <= inst27.DB_MAX_OUTPUT_PORT_TYPE
+
+
